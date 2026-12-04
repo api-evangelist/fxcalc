@@ -64,37 +64,21 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-fxCalc provides real-time foreign exchange rates, currency conversion tools, interactive charts, and embeddable widgets for websites. Their API offers programmatic access to up-to-date forex data, enabling developers to integrate currency conversion, rate lookups, and market visualizations into applications. The platform also includes a developer portal with documentation, example code, and support resources, aiming to make foreign exchange information clear and accessible for both consumers and businesses.
+fxCalc provides a foreign exchange rates API that allows developers to retrieve real-time and historical currency conversion data, access forex charts, and embed currency widgets into applications. The service offers endpoints for rate lookups, conversion calculations, and market data, supporting multiple base and target currencies. It aims to simplify integration of forex functionality for web, mobile, and enterprise platforms, with comprehensive documentation and example code to help developers get started quickly.
 
-**Areas:** Finance · Currency · API · Data · Conversion
+**Areas:** Company · Finance · Currency · API · Forex
 
 ## fxCalc on APIs.io
 
 Everything profiled for fxCalc is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/fxcalc/](https://apis.io/providers/fxcalc/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (1)
 
-- [FXCalc FOREX API](https://apis.io/apis/fxcalc/fxcalc-forex-api/) — FOREX data API providing real-time rates, currency conversion, charts and widgets.
-- [fxCalc Exchange API](https://apis.io/apis/fxcalc/fxcalc-exchange-api/) — The Exchange API from fxCalc, for exchange.
-- [fxCalc Health API](https://apis.io/apis/fxcalc/fxcalc-health-api/) — The Health API from fxCalc, for health.
-- [fxCalc Quote API](https://apis.io/apis/fxcalc/fxcalc-quote-api/) — The Quote API from fxCalc, for quote.
-- [fxCalc Symbol API](https://apis.io/apis/fxcalc/fxcalc-symbol-api/) — The Symbol API from fxCalc, for symbol.
+- [fxCalc API](https://apis.io/apis/fxcalc/fxcalc-api/) — fxCalc API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
-
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [fxCalc Agentic Access](https://apis.io/agentic-access/fxcalc/fxcalc-agentic-access/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Fxcalc Context](https://apis.io/jsonld/fxcalc/fxcalc-context/)
 
 #### Governance rules (1)
 
@@ -102,18 +86,11 @@ Spectral rulesets for the provider's contracts.
 
 - [fxCalc API Rules](https://apis.io/rules/fxcalc/fxcalc-rules/)
 
-#### Security (2)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [fxCalc Authentication](https://apis.io/security/fxcalc/fxcalc-authentication/)
 - [fxCalc Domain Security](https://apis.io/security/fxcalc/fxcalc-domain-security/)
-
-#### OAuth scopes (1)
-
-The permissions the API asks for.
-
-- [fxCalc Scopes](https://apis.io/scopes/fxcalc/fxcalc-scopes/)
 
 ## Where to find this API
 
@@ -121,38 +98,38 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://fxcalc.com)
 - [Documentation](https://api.fxcalc.com)
-- [API reference](https://api.fxcalc.com)
-- [Blog](https://blog.fxcalc.com)
+- [API reference](https://api.fxcalc.com/docs)
+- [Blog](https://blog.fxcalc.com/)
 - [Privacy policy](https://fxcalc.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 42.0** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 36.6** — thin · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 55.8 |
+| Discoverability | 71.7 |
+| Contract quality | 45.3 |
 | Contract governance | 79.1 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 40.5 |
+| Developer ergonomics | 35.0 |
 | Access clarity | 8.5 |
 
-**Agent readiness 41.3** — agent-ready (gated down from agent-native)
+**Agent readiness 28.7** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | partial |
+| Error Semantics | — |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -162,14 +139,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | distinct |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/fxcalc/](https://apis.io/providers/fxcalc/).
 
